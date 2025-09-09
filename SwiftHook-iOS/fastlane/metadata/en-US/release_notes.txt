@@ -1,0 +1,20 @@
+Welcome to SwiftHook - the future of authentic dating!
+
+🚀 NEW FEATURES:
+• Video profile introductions for authentic connections
+• AI-powered interest matching system
+• Real-time chat with typing indicators
+• Location-based discovery with privacy controls
+• Advanced filtering options
+
+💫 EXPERIENCE:
+• Sleek, modern SwiftUI interface
+• Smooth animations and intuitive navigation
+• Optimized for iOS 17 and later
+
+🔒 PRIVACY & SAFETY:
+• Comprehensive user verification
+• Secure messaging system
+• Privacy-first location services
+
+Start your journey to meaningful connections today!

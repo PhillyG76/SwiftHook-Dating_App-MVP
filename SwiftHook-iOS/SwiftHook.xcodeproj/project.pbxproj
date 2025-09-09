@@ -1,0 +1,488 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5A1A1A1A1A1A1A1A /* SwiftHookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A19 /* SwiftHookApp.swift */; };
+		5A1A1A1A1A1A1A1C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A1B /* ContentView.swift */; };
+		5A1A1A1A1A1A1A1E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A1D /* Assets.xcassets */; };
+		5A1A1A1A1A1A1A21 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A20 /* Preview Assets.xcassets */; };
+		5A1A1A1A1A1A1A23 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A22 /* AppViewModel.swift */; };
+		5A1A1A1A1A1A1A25 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A24 /* Models.swift */; };
+		5A1A1A1A1A1A1A27 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A26 /* AuthView.swift */; };
+		5A1A1A1A1A1A1A29 /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A28 /* ExploreView.swift */; };
+		5A1A1A1A1A1A1A2B /* CreateProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A2A /* CreateProfileView.swift */; };
+		5A1A1A1A1A1A1A2D /* MatchesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A2C /* MatchesView.swift */; };
+		5A1A1A1A1A1A1A2F /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A2E /* ChatView.swift */; };
+		5A1A1A1A1A1A1A31 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A30 /* ProfileView.swift */; };
+		5A1A1A1A1A1A1A33 /* FiltersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A32 /* FiltersView.swift */; };
+		5A1A1A1A1A1A1A35 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A34 /* ImagePicker.swift */; };
+		5A1A1A1A1A1A1A37 /* VideoRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A36 /* VideoRecorderView.swift */; };
+		5A1A1A1A1A1A1A39 /* CLLocationManagerDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A1A1A1A1A1A1A38 /* CLLocationManagerDelegate.swift */; };
+		5A1A1A1A1A1A1A3B /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 5A1A1A1A1A1A1A3A /* Alamofire */; };
+		5A1A1A1A1A1A1A3D /* Starscream in Frameworks */ = {isa = PBXBuildFile; productRef = 5A1A1A1A1A1A1A3C /* Starscream */; };
+		5A1A1A1A1A1A1A3F /* JWTDecode in Frameworks */ = {isa = PBXBuildFile; productRef = 5A1A1A1A1A1A1A3E /* JWTDecode */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5A1A1A1A1A1A1A16 /* SwiftHook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftHook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A1A1A1A1A1A1A19 /* SwiftHookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftHookApp.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A1B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A1D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A20 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A22 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A24 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A26 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A28 /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A2A /* CreateProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateProfileView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A2C /* MatchesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A2E /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A30 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A32 /* FiltersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FiltersView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A34 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A36 /* VideoRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoRecorderView.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A38 /* CLLocationManagerDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CLLocationManagerDelegate.swift; sourceTree = "<group>"; };
+		5A1A1A1A1A1A1A40 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5A1A1A1A1A1A1A13 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A1A1A1A1A1A1A3B /* Alamofire in Frameworks */,
+				5A1A1A1A1A1A1A3D /* Starscream in Frameworks */,
+				5A1A1A1A1A1A1A3F /* JWTDecode in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5A1A1A1A1A1A1A0D /* SwiftHook */ = {
+			isa = PBXGroup;
+			children = (
+				5A1A1A1A1A1A1A40 /* Info.plist */,
+				5A1A1A1A1A1A1A19 /* SwiftHookApp.swift */,
+				5A1A1A1A1A1A1A1B /* ContentView.swift */,
+				5A1A1A1A1A1A1A22 /* AppViewModel.swift */,
+				5A1A1A1A1A1A1A24 /* Models.swift */,
+				5A1A1A1A1A1A1A38 /* CLLocationManagerDelegate.swift */,
+				5A1A1A1A1A1A1A41 /* Views */,
+				5A1A1A1A1A1A1A42 /* Components */,
+				5A1A1A1A1A1A1A1D /* Assets.xcassets */,
+				5A1A1A1A1A1A1A1F /* Preview Content */,
+			);
+			path = SwiftHook;
+			sourceTree = "<group>";
+		};
+		5A1A1A1A1A1A1A0C = {
+			isa = PBXGroup;
+			children = (
+				5A1A1A1A1A1A1A0D /* SwiftHook */,
+				5A1A1A1A1A1A1A17 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5A1A1A1A1A1A1A17 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5A1A1A1A1A1A1A16 /* SwiftHook.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5A1A1A1A1A1A1A1F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				5A1A1A1A1A1A1A20 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		5A1A1A1A1A1A1A41 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5A1A1A1A1A1A1A26 /* AuthView.swift */,
+				5A1A1A1A1A1A1A28 /* ExploreView.swift */,
+				5A1A1A1A1A1A1A2A /* CreateProfileView.swift */,
+				5A1A1A1A1A1A1A2C /* MatchesView.swift */,
+				5A1A1A1A1A1A1A2E /* ChatView.swift */,
+				5A1A1A1A1A1A1A30 /* ProfileView.swift */,
+				5A1A1A1A1A1A1A32 /* FiltersView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5A1A1A1A1A1A1A42 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				5A1A1A1A1A1A1A34 /* ImagePicker.swift */,
+				5A1A1A1A1A1A1A36 /* VideoRecorderView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5A1A1A1A1A1A1A15 /* SwiftHook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A1A1A1A1A1A1A24 /* Build configuration list for PBXNativeTarget "SwiftHook" */;
+			buildPhases = (
+				5A1A1A1A1A1A1A12 /* Sources */,
+				5A1A1A1A1A1A1A13 /* Frameworks */,
+				5A1A1A1A1A1A1A14 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwiftHook;
+			packageProductDependencies = (
+				5A1A1A1A1A1A1A3A /* Alamofire */,
+				5A1A1A1A1A1A1A3C /* Starscream */,
+				5A1A1A1A1A1A1A3E /* JWTDecode */,
+			);
+			productName = SwiftHook;
+			productReference = 5A1A1A1A1A1A1A16 /* SwiftHook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5A1A1A1A1A1A1A0E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					5A1A1A1A1A1A1A15 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 5A1A1A1A1A1A1A11 /* Build configuration list for PBXProject "SwiftHook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5A1A1A1A1A1A1A0C;
+			packageReferences = (
+				5A1A1A1A1A1A1A39 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				5A1A1A1A1A1A1A3B /* XCRemoteSwiftPackageReference "Starscream" */,
+				5A1A1A1A1A1A1A3D /* XCRemoteSwiftPackageReference "JWTDecode.swift" */,
+			);
+			productRefGroup = 5A1A1A1A1A1A1A17 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5A1A1A1A1A1A1A15 /* SwiftHook */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A1A1A1A1A1A1A14 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A1A1A1A1A1A1A21 /* Preview Assets.xcassets in Resources */,
+				5A1A1A1A1A1A1A1E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5A1A1A1A1A1A1A12 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A1A1A1A1A1A1A23 /* AppViewModel.swift in Sources */,
+				5A1A1A1A1A1A1A25 /* Models.swift in Sources */,
+				5A1A1A1A1A1A1A27 /* AuthView.swift in Sources */,
+				5A1A1A1A1A1A1A29 /* ExploreView.swift in Sources */,
+				5A1A1A1A1A1A1A2B /* CreateProfileView.swift in Sources */,
+				5A1A1A1A1A1A1A2D /* MatchesView.swift in Sources */,
+				5A1A1A1A1A1A1A2F /* ChatView.swift in Sources */,
+				5A1A1A1A1A1A1A31 /* ProfileView.swift in Sources */,
+				5A1A1A1A1A1A1A33 /* FiltersView.swift in Sources */,
+				5A1A1A1A1A1A1A35 /* ImagePicker.swift in Sources */,
+				5A1A1A1A1A1A1A37 /* VideoRecorderView.swift in Sources */,
+				5A1A1A1A1A1A1A39 /* CLLocationManagerDelegate.swift in Sources */,
+				5A1A1A1A1A1A1A1C /* ContentView.swift in Sources */,
+				5A1A1A1A1A1A1A1A /* SwiftHookApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5A1A1A1A1A1A1A22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5A1A1A1A1A1A1A23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5A1A1A1A1A1A1A25 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SwiftHook/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SwiftHook/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "SwiftHook needs camera access to let you take photos and record intro videos for your profile.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SwiftHook uses your location to show you people nearby and verify you're in the supported region.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SwiftHook needs microphone access to record audio for your intro videos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "SwiftHook needs access to your photo library to let you select photos for your profile.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifthook.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5A1A1A1A1A1A1A26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SwiftHook/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SwiftHook/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "SwiftHook needs camera access to let you take photos and record intro videos for your profile.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "SwiftHook uses your location to show you people nearby and verify you're in the supported region.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SwiftHook needs microphone access to record audio for your intro videos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "SwiftHook needs access to your photo library to let you select photos for your profile.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swifthook.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5A1A1A1A1A1A1A11 /* Build configuration list for PBXProject "SwiftHook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A1A1A1A1A1A1A22 /* Debug */,
+				5A1A1A1A1A1A1A23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A1A1A1A1A1A1A24 /* Build configuration list for PBXNativeTarget "SwiftHook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A1A1A1A1A1A1A25 /* Debug */,
+				5A1A1A1A1A1A1A26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5A1A1A1A1A1A1A39 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.8.0;
+			};
+		};
+		5A1A1A1A1A1A1A3B /* XCRemoteSwiftPackageReference "Starscream" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/daltoniam/Starscream.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.0;
+			};
+		};
+		5A1A1A1A1A1A1A3D /* XCRemoteSwiftPackageReference "JWTDecode.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/auth0/JWTDecode.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5A1A1A1A1A1A1A3A /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5A1A1A1A1A1A1A39 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		5A1A1A1A1A1A1A3C /* Starscream */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5A1A1A1A1A1A1A3B /* XCRemoteSwiftPackageReference "Starscream" */;
+			productName = Starscream;
+		};
+		5A1A1A1A1A1A1A3E /* JWTDecode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5A1A1A1A1A1A1A3D /* XCRemoteSwiftPackageReference "JWTDecode.swift" */;
+			productName = JWTDecode;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5A1A1A1A1A1A1A0E /* Project object */;
+}

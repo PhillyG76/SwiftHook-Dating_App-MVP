@@ -1,0 +1,49 @@
+name: iOS Build and Deploy
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Setup Xcode
+      uses: maxim-lobanov/setup-xcode@v1
+      with:
+        xcode-version: latest-stable
+    
+    - name: Install dependencies
+      run: |
+        cd SwiftHook-iOS
+        xcodebuild -resolvePackageDependencies
+    
+    - name: Build for Testing
+      run: |
+        cd SwiftHook-iOS
+        xcodebuild -project SwiftHook.xcodeproj -scheme SwiftHook -destination 'platform=iOS Simulator,name=iPhone 15' build-for-testing
+    
+    - name: Run Tests
+      run: |
+        cd SwiftHook-iOS
+        xcodebuild -project SwiftHook.xcodeproj -scheme SwiftHook -destination 'platform=iOS Simulator,name=iPhone 15' test-without-building
+    
+    - name: Archive App
+      run: |
+        cd SwiftHook-iOS
+        xcodebuild -project SwiftHook.xcodeproj -scheme SwiftHook -configuration Release -archivePath SwiftHook.xcarchive archive
+    
+    - name: Export IPA
+      run: |
+        cd SwiftHook-iOS
+        xcodebuild -exportArchive -archivePath SwiftHook.xcarchive -exportPath . -exportOptionsPlist ExportOptions.plist
+    
+    - name: Upload to TestFlight
+      env:
+        APP_STORE_CONNECT_API_KEY: ${{ secrets.APP_STORE_CONNECT_API_KEY }}
+      run: |
+        cd SwiftHook-iOS
+        xcrun altool --upload-app --type ios --file SwiftHook.ipa --apiKey $APP_STORE_CONNECT_API_KEY
