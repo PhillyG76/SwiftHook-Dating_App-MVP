@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SwiftHook iOS Testing</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-section { margin: 20px 0; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+        .test-passed { background-color: #d4edda; }
+        .test-failed { background-color: #f8d7da; }
+        button { padding: 10px 20px; margin: 5px; }
+    </style>
+</head>
+<body>
+    <h1>🧪 SwiftHook iOS Web Testing Suite</h1>
+    
+    <div class="test-section">
+        <h3>📱 iOS Simulator Options</h3>
+        <ul>
+            <li><strong>Appetize.io</strong>: Upload your .app file for web-based iOS testing</li>
+            <li><strong>BrowserStack</strong>: Real device testing in browser</li>
+            <li><strong>GitHub Codespaces</strong>: macOS environment in browser</li>
+        </ul>
+    </div>
+    
+    <div class="test-section">
+        <h3>🔧 Manual Testing Checklist</h3>
+        <div id="testChecklist">
+            <label><input type="checkbox"> Launch app successfully</label><br>
+            <label><input type="checkbox"> Location permission granted</label><br>
+            <label><input type="checkbox"> Camera permission works</label><br>
+            <label><input type="checkbox"> OTP authentication flow</label><br>
+            <label><input type="checkbox"> Profile creation form</label><br>
+            <label><input type="checkbox"> Interest selection (max 5)</label><br>
+            <label><input type="checkbox"> Photo upload simulation</label><br>
+            <label><input type="checkbox"> Video recording (10s limit)</label><br>
+            <label><input type="checkbox"> Explore screen loads</label><br>
+            <label><input type="checkbox"> Profile cards display</label><br>
+            <label><input type="checkbox"> Like functionality</label><br>
+            <label><input type="checkbox"> Match notification</label><br>
+            <label><input type="checkbox"> Chat interface</label><br>
+            <label><input type="checkbox"> Real-time typing</label><br>
+            <label><input type="checkbox"> Geofencing validation</label><br>
+        </div>
+        <button onclick="checkProgress()">Check Progress</button>
+    </div>
+    
+    <div class="test-section">
+        <h3>🌐 API Connection Test</h3>
+        <button onclick="testAPIConnection()">Test API Connection</button>
+        <div id="apiResults"></div>
+    </div>
+    
+    <script>
+        function checkProgress() {
+            const checkboxes = document.querySelectorAll('#testChecklist input[type="checkbox"]');
+            const checked = document.querySelectorAll('#testChecklist input[type="checkbox"]:checked');
+            const percentage = Math.round((checked.length / checkboxes.length) * 100);
+            alert(`Testing Progress: ${percentage}% complete (${checked.length}/${checkboxes.length} tests)`);
+        }
+        
+        async function testAPIConnection() {
+            const resultsDiv = document.getElementById('apiResults');
+            resultsDiv.innerHTML = 'Testing...';
+            
+            try {
+                const response = await fetch('http://localhost:4000/health');
+                const data = await response.json();
+                resultsDiv.innerHTML = `<div class="test-passed">✅ API Connected: ${JSON.stringify(data)}</div>`;
+            } catch (error) {
+                resultsDiv.innerHTML = `<div class="test-failed">❌ API Error: ${error.message}</div>`;
+            }
+        }
+    </script>
+</body>
+</html>
