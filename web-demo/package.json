@@ -14,8 +14,7 @@
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "framer-motion": "^10.16.5",
-    "react-spring": "^9.7.3",
-    "use-gesture": "^10.2.27",
+    "@use-gesture/react": "^10.2.27",
     "@heroicons/react": "^2.0.18",
     "tailwindcss": "^3.3.6",
     "autoprefixer": "^10.4.16",
@@ -29,4 +28,4 @@
     "eslint-config-next": "14.0.3",
     "typescript": "5.2.2"
   }
-}Build timestamp: Wed, Sep 10, 2025  8:04:12 AM
+}
