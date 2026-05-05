@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { HeartIcon, ChatBubbleLeftRightIcon, UserIcon, SparklesIcon } from '@heroicons/react/24/solid'
+import Link from 'next/link'
 import SwipeableCard from '../components/SwipeableCard'
 import AuthScreen from '../components/AuthScreen'
 import MatchesScreen from '../components/MatchesScreen'
@@ -123,7 +124,7 @@ export default function Home() {
         </div>
 
         {/* Bottom Tab Bar */}
-        <div className="absolute bottom-0 left-0 right-0 bg-white border-t border-gray-100 px-6 py-3">
+        <div className="absolute bottom-0 left-0 right-0 bg-white border-t border-gray-100 px-4 py-3">
           <div className="flex justify-around items-center">
             {[
               { icon: HeartIcon, label: 'Discover', index: 0 },
@@ -134,8 +135,8 @@ export default function Home() {
                 key={index}
                 onClick={() => setCurrentTab(index)}
                 className={`flex flex-col items-center space-y-1 p-2 rounded-xl transition-all duration-200 ${
-                  currentTab === index 
-                    ? 'text-pink-500 bg-pink-50 scale-110' 
+                  currentTab === index
+                    ? 'text-pink-500 bg-pink-50 scale-110'
                     : 'text-gray-500 hover:text-pink-400'
                 }`}
               >
@@ -143,6 +144,13 @@ export default function Home() {
                 <span className="text-xs font-medium">{label}</span>
               </button>
             ))}
+            <Link
+              href="/options-game/"
+              className="flex flex-col items-center space-y-1 p-2 rounded-xl transition-all duration-200 text-gray-500 hover:text-indigo-500"
+            >
+              <span className="text-xl leading-none">📈</span>
+              <span className="text-xs font-medium">Trade</span>
+            </Link>
           </div>
         </div>
       </div>
